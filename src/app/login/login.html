@@ -1,0 +1,9 @@
+<form #myForm = "ngForm" (ngSubmit)="login(myForm.value)">
+  <input type="email" placeholder = 'email' ngModel name = 'email'>
+  <input type="password" placeholder = 'password' ngModel name = 'password'>
+ 
+ <button>Log-in</button>
+
+</form>
+
+<a routerLink = '/register'>I dont have an account</a>

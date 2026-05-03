@@ -1,0 +1,13 @@
+<form #myForm = "ngForm" (ngSubmit)="register(myForm.value)">
+  <input type="text" placeholder = 'first Name'ngModel name = 'firstName'>
+  <input type="text" placeholder = 'last Name' ngModel name = 'lastName'>
+  <input type="email" [(ngModel)]="email" placeholder = 'email' ngModel name = 'email'>
+  <input type="password" placeholder = 'password' ngModel name = 'password'>
+ 
+ <button>Register</button>
+  
+</form>
+@if(showInput){
+<input type="text" [(ngModel)] = 'code'>
+<button (click) = 'verify()'>Verify</button>  
+}

@@ -1,0 +1,11 @@
+<nav>
+  <ul>
+    <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+
+    @if (isAuthorized()) {
+      <button (click) = 'logout()'>Log-out</button>
+    } @else {
+      <li><a routerLink="/login" routerLinkActive="active">Log-in</a></li>
+    }
+  </ul>
+</nav>
