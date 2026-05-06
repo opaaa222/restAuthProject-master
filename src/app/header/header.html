@@ -1,11 +1,15 @@
-<nav>
-  <ul>
-    <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+<header>
+  <nav>
+    <div class="logo">My App</div>
+    <ul>
+      <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
 
-    @if (isAuthorized()) {
-      <button (click) = 'logout()'>Log-out</button>
-    } @else {
-      <li><a routerLink="/login" routerLinkActive="active">Log-in</a></li>
-    }
-  </ul>
-</nav>
+      @if (isAuthorized()) {
+        <li><button class="logout-btn" (click)='logout()'>Log-out</button></li>
+      } @else {
+        <li><a routerLink="/login" routerLinkActive="active">Log-in</a></li>
+        <li><a routerLink="/register" routerLinkActive="active" class="register-link">Register</a></li>
+      }
+    </ul>
+  </nav>
+</header>

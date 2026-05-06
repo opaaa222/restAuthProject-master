@@ -1,17 +1,14 @@
 import { Injectable, signal } from '@angular/core';
 
-@Injectable({
-  providedIn: 'root',
-})
+@Injectable({ providedIn: 'root' })
 export class Auth {
-  authorized = signal(localStorage.getItem('accessToken') ? true : false)
+  authorized = signal(!!localStorage.getItem('accessToken'));
 
-  authorize(){
-    this.authorized.set(true)
+  authorize() {
+    this.authorized.set(true);
   }
 
-  unauthorize(){
-    this.authorized.set(false)
+  unauthorize() {
+    this.authorized.set(false);
   }
-
 }

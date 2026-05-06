@@ -1,3 +1,47 @@
-.active{
- border-bottom: 1px solid black;
+header {
+  background-color: white;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 1rem 2rem;
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #4f46e5;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+
+      li {
+        a {
+          text-decoration: none;
+          color: #4b5563;
+          font-weight: 500;
+          transition: color 0.3s;
+
+          &:hover, &.active {
+            color: #4f46e5;
+          }
+        }
+
+        .register-link {
+          background-color: #4f46e5;
+          color: white;
+          padding: 8px 16px;
+          border-radius: 6px;
+          &:hover { color: white; background-color: #4338ca; }
+        }
+      }
+    }
+  }
 }
